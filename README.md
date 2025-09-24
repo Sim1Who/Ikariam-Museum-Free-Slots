@@ -15,3 +15,7 @@ Come funziona? È semplice:
 Preparati a un nuovo livello di efficienza nella gestione del tuo impero in Ikariam!
 
 <img width="1280" height="800" alt="frontimage" src="https://github.com/user-attachments/assets/961a7f16-9ed0-4349-9938-0decf004121c" />
+
+Look at that:
+
+<img width="1280" height="800" alt="ikaCultureScreen" src="https://github.com/user-attachments/assets/0edc0b75-2f02-40d0-b91b-967ef39ecaf2" />
