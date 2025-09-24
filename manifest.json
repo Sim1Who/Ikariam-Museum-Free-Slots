@@ -1,0 +1,18 @@
+{
+    "manifest_version": 3,
+    "name": "Ikariam Museum Free Slots",
+    "version": "1.0",
+    "description": "Calcola e visualizza i posti liberi per i beni culturali nei musei di Ikariam.",
+    "permissions": ["activeTab", "scripting"],
+    "content_scripts": [
+      {
+        "matches": ["https://*.ikariam.gameforge.com/*"],
+        "js": ["contentScript.js"]
+      }
+    ],
+    "action": {
+      "default_popup": "popup.html",
+      "default_icon": "icon.png",
+      "default_title": "Posti Liberi Museo"
+    }
+  }
