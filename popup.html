@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Dati Ikariam</title>
+    <!-- Include Supabase library first (it defines window.supabase) -->
+    <script src="supabase.js"></script>
+    <!-- Your popup script (loads after Supabase) -->
+    <script src="popup.js"></script>
+    <!-- Optional: Add some basic CSS -->
+    <style>
+        body { font-family: Arial, sans-serif; padding: 10px; width: 280px; }
+        button { margin-top: 10px; padding: 5px; width: 100%; }
+        p { margin: 5px 0; }
+        #lista-container { margin-top: 15px; }
+        #lista-container h4 { margin-bottom: 5px; }
+        #loadListButton { font-size: 0.9em; }
+        ul { max-height: 150px; overflow-y: auto; padding-left: 20px; }
+        li { margin: 2px 0; font-size: 0.9em; }
+        .loading { color: #888; }
+        .error { color: #f00; }
+    </style>
+</head>
+<body>
+    <h3>Dati Giocatore e Museo</h3>
+    <p><strong>Server:</strong> <span id="server-name">Caricamento...</span></p>
+    <p><strong>Giocatore:</strong> <span id="player-name">Caricamento...</span></p>
+    <p><strong>Posti Liberi al Museo:</strong> <span id="free-slots">Caricamento...</span></p>
+    <button id="saveButton">Salva Dati</button>
+
+    <div id="lista-container" style="display: none;">
+        <h4>Dati Salvati per questo Server (ultimi 10):</h4>
+        <button id="loadListButton">Carica Lista</button>
+        <ul id="lista-giocatori"></ul>
+        <p id="lista-status" class="loading">Clicca per caricare la lista...</p>
+    </div>
+</body>
+</html>
