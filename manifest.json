@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "Ikariam Museum Free Slots",
-    "version": "1.0",
+    "version": "1.1",
     "description": "Calcola e visualizza i posti liberi per i beni culturali, il nome del giocatore e il server.",
     "permissions": [
       "activeTab",
